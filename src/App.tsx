@@ -4,6 +4,7 @@ import { Hero } from './components/Hero'
 import { ProjectModal } from './components/ProjectModal'
 import { ProjectsSection } from './components/ProjectsSection'
 import { TechStack } from './components/TechStack'
+import { Timeline } from './components/Timeline'
 import { useProfile } from './hooks/useProfile'
 import type { Project } from './types/project'
 
@@ -22,6 +23,7 @@ function App() {
           onSelectProject={setSelectedProject}
         />
         <TechStack profile={profile} />
+        <Timeline />
       </main>
 
       <ProjectModal
