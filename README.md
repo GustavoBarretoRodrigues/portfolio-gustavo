@@ -1,75 +1,34 @@
-# React + TypeScript + Vite
+# Portfólio — Gustavo B. Rodrigues
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Portfólio profissional de página única desenvolvido para apresentar projetos, stack técnica, trajetória e formas de contato em **Desenvolvimento Full Stack**, **Automação de Processos** e **Infraestrutura / Service Desk**.
 
-Currently, two official plugins are available:
+## ✨ Funcionalidades
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Perfis dinâmicos via URL (`?perfil=`):**
+  - Padrão (`/`): visão completa (`Todos`).
+  - `?perfil=fullstack`: destaca projetos, stack e currículo de Full Stack & Automação.
+  - `?perfil=servicedesk`: destaca projetos, stack e currículo de Infraestrutura & Service Desk.
+- **Filtro local de projetos:** permite explorar outras áreas na seção de projetos sem alterar o perfil global nem a URL.
+- **Modal acessível de estudos de caso:** foco gerenciado (*focus trap*), fechamento com `Escape` e clique fora, e exibição responsiva da arquitetura quando disponível.
+- **Stack técnica e trajetória:** separação entre tecnologias principais e em formação, além de linha do tempo independente para experiência profissional e formação acadêmica.
+- **Contato prático:** cópia de e-mail com feedback via `aria-live="polite"`, links externos e download direto dos dois currículos em PDF.
+- **Responsividade, acessibilidade e SEO:** suporte a `prefers-reduced-motion`, semântica HTML e metadados Open Graph.
 
-## React Compiler
+## 🛠️ Tecnologias
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React 19
+- TypeScript
+- Vite
+- Tailwind CSS v4
+- ESLint
 
-## Expanding the ESLint configuration
+## 📁 Estrutura Principal
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
-```
-
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
-```
+```text
+src/
+├── components/   # Header, Hero, ProjectsSection, ProjectCard, ProjectModal, TechStack, Timeline, About, Contact, Footer
+├── data/         # Dados centralizados (projetos, skills e experiência)
+├── hooks/        # useProfile (sincronização com ?perfil= na URL)
+└── types/        # Interfaces TypeScript
+public/
+└── curriculos/   # Currículos em PDF (Full Stack e Service Desk)
