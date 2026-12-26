@@ -1,4 +1,7 @@
 import { useState } from 'react'
+import { About } from './components/About'
+import { Contact } from './components/Contact'
+import { Footer } from './components/Footer'
 import { Header } from './components/Header'
 import { Hero } from './components/Hero'
 import { ProjectModal } from './components/ProjectModal'
@@ -24,7 +27,11 @@ function App() {
         />
         <TechStack profile={profile} />
         <Timeline />
+        <About />
+        <Contact profile={profile} />
       </main>
+
+      <Footer />
 
       <ProjectModal
         project={selectedProject}
