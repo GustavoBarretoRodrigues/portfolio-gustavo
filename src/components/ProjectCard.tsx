@@ -28,14 +28,14 @@ export function ProjectCard({ project, onSelectProject }: ProjectCardProps) {
     <article
       className={`flex h-full flex-col rounded-2xl border border-text-secondary/20 bg-bg-card p-6 transition-colors duration-200 ${hoverBorderClasses}`}
     >
-      <div className="flex flex-wrap items-center justify-between gap-3">
+      <div className="flex flex-col items-start gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:justify-between">
         <span
           className={`inline-flex items-center rounded-full border px-3 py-1 text-xs font-medium ${badgeClasses}`}
         >
           {project.categoryLabel}
         </span>
 
-        <div className="text-right">
+        <div className="text-left sm:text-right">
           <p className={`text-lg font-bold leading-tight ${metricClasses}`}>
             {project.impactMetric}
           </p>

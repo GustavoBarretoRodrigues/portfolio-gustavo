@@ -74,7 +74,7 @@ export function TechStack({ profile }: TechStackProps) {
                 key={group.id}
                 className={getCoreCardClasses(group, profile)}
               >
-                <div className="flex flex-wrap items-center justify-between gap-2">
+                <div className="flex flex-col items-start gap-2 sm:flex-row sm:items-center sm:justify-between">
                   <h4 className="text-base font-semibold text-text-primary">
                     {group.title}
                   </h4>

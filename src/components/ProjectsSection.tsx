@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { useState } from 'react'
 import { projects } from '../data/projects'
 import type { ProfileMode, Project } from '../types/project'
 import { ProjectCard } from './ProjectCard'
@@ -33,11 +33,13 @@ export function ProjectsSection({
   profile,
   onSelectProject,
 }: ProjectsSectionProps) {
+  const [prevProfile, setPrevProfile] = useState<ProfileMode>(profile)
   const [selectedFilter, setSelectedFilter] = useState<ProfileMode>(profile)
 
-  useEffect(() => {
+  if (prevProfile !== profile) {
+    setPrevProfile(profile)
     setSelectedFilter(profile)
-  }, [profile])
+  }
 
   const filteredProjects = projects.filter((project) => {
     if (selectedFilter === 'all') {
