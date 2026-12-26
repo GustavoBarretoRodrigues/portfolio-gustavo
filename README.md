@@ -1,5 +1,7 @@
 # Portfólio — Gustavo B. Rodrigues
 
+🔗 **Acesse o portfólio:** [portfolio-gustavo-wine.vercel.app](https://portfolio-gustavo-wine.vercel.app)
+
 Portfólio profissional desenvolvido para apresentar minha trajetória, projetos, conhecimentos técnicos e experiências na área de Tecnologia da Informação.
 
 O projeto reúne trabalhos relacionados a **Desenvolvimento Full Stack, Automação de Processos e Infraestrutura de TI**, permitindo explorar diferentes áreas de atuação por meio de uma interface moderna e responsiva.
